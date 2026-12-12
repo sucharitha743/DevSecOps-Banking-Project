@@ -57,13 +57,4 @@ jobs:
 
           kubectl apply -f k8s/deployment.yaml
 
-          kubectl rollout status deployment/banking-app --timeout=120s- name: Deploy to Kubernetes
-        if: github.event_name == 'push'
-        run: |
-          $imageName = "ghcr.io/${{ github.repository_owner }}/banking-app:${{ github.sha }}"
-
-          kubectl apply -f k8s/deployment.yaml
-
-          kubectl set image deployment/banking-app banking-app=$imageName
-
           kubectl rollout status deployment/banking-app --timeout=120s
