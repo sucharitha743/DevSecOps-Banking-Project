@@ -50,7 +50,7 @@ jobs:
         run: |
           $imageName = "ghcr.io/${{ github.repository_owner }}/banking-app:${{ github.sha }}"
 
-          (Get-Content k8s/deployment.yaml -Raw).Replace(
+          (Get-Content k8s/deployment.yml -Raw).Replace(
             "ghcr.io/sucharitha743/banking-app:latest",
             $imageName
           ) | Set-Content k8s/deployment.yml
