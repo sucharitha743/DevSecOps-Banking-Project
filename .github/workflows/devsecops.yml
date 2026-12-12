@@ -22,7 +22,7 @@ jobs:
           go-version: '1.24'
 
       - name: Install Gitleaks
-        run:  go install github.com/zricethezav/gitleaks/v8@v8.30.1 
+        run: go install github.com/zricethezav/gitleaks/v8@v8.30.1 
 
       - name: Scan for exposed secrets
         run: gitleaks dir . --verbose
