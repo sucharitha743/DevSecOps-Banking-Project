@@ -6,7 +6,7 @@ def home():
     return jsonify({
         "application": "banking application",
         "status": "Running",
-        "message":"welcome to DevSecops"
+        "message": "Automated CI/CD Deployment Successful!"
     })
 @app.route("/health")
 def health():
