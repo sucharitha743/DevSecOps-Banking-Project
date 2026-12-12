@@ -53,8 +53,8 @@ jobs:
           (Get-Content k8s/deployment.yaml -Raw).Replace(
             "ghcr.io/sucharitha743/banking-app:latest",
             $imageName
-          ) | Set-Content k8s/deployment.yaml
+          ) | Set-Content k8s/deployment.yml
 
-          kubectl apply -f k8s/deployment.yaml
+          kubectl apply -f k8s/deployment.yml
 
           kubectl rollout status deployment/banking-app --timeout=120s
