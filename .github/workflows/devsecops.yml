@@ -40,6 +40,6 @@ jobs:
 
       - name: Push Docker image to GHCR
         run: |
-          IMAGE_NAME=ghcr.io/$sucharitha743/banking-app:v4
+          IMAGE_NAME=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/banking-app:v4
           docker tag banking-app:v4 $IMAGE_NAME
           docker push $IMAGE_NAME
