@@ -258,3 +258,14 @@ Use Kubernetes port-forwarding to access Prometheus and Grafana locally.
 ### Project Repository
 
 GitHub: https://github.com/sucharitha743/DevSecOps-Banking-Project
+
+## Project Screenshots
+
+### GitHub Actions CI/CD Pipeline
+![GitHub Actions Pipeline](screenshots/github-actions-pipeline.png)
+
+### Kubernetes Deployment and HPA
+![Kubernetes Status](screenshots/kubernetes-status.png)
+
+### Grafana Monitoring Dashboard
+![Grafana Dashboard](screenshots/grafana-dashboard.png)
